@@ -1,0 +1,25 @@
+<resources>
+    <!-- String for the application's name, used in AndroidManifest.xml -->
+    <string name="app_name">Simple Music Player</string>
+
+    <!-- Strings used in the activity_main.xml layout file -->
+    <string name="song_title_placeholder">🎵 Now Playing: Music</string>
+    <string name="album_art_description">Album Art for the current song</string>
+    <string name="time_placeholder">00:00 / 00:00</string>
+    <string name="volume_label">🔊 Volume</string>
+    <string name="play_button_label">▶️ Play</string>
+    <string name="restart_button_label">🔄 Restart</string>
+    <string name="stop_button_label">⏹ Stop</string>
+    <string name="song_list_button_label">📜 Song List</string>
+
+    <!-- Strings used in the MainActivity.java file -->
+    <string name="now_playing_music">Now Playing: Music 🎵</string>
+    <string name="now_playing_format">🎵 Now Playing: %1$s</string>
+    <string name="error_music_file">Error: Music file cannot be played.</string>
+    <string name="pause_button">⏸ Pause</string>
+    <string name="time_format">%1$s / %2$s</string>
+
+    <!-- Strings for Song List Activity -->
+    <string name="song_library_title">🎵 Song Library</string>
+
+</resources>
